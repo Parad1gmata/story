@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Paradigmata</title><style>html,body{margin:0;background:#050608}</style><style>
+@font-face{font-family:"PS";src:url(fonts/story-serif.woff) format("woff");font-weight:500;font-display:swap}
+@font-face{font-family:"PK";src:url(fonts/story-black.woff) format("woff");font-weight:900;font-display:swap}
+@font-face{font-family:"PM";src:url(fonts/story-mono.woff) format("woff");font-weight:400;font-display:swap}
+body{background:#060709;color:#c9cbca}
+.side,.toc,header.top,main>h1,main>.stamp{display:none!important}
+.shell{display:block;max-width:none;margin:0}main{padding:0;overflow:hidden}
+.back{position:absolute;z-index:3;top:22px;left:28px;font-size:14px;color:#a3a7a8!important;text-decoration:none}
+main h2,.t,.say,.ends h3{font-family:"PK","Noto Sans KR",sans-serif;font-weight:900}
+main h2{font-size:clamp(27px,3vw,43px);line-height:1.36;letter-spacing:-.035em;color:#f2f3f1;border:0;margin:0 0 1.1em;padding:0;word-break:keep-all}
+.hero{position:relative;height:100vh;min-height:600px;background:#060709 url(img/hb-star.jpg) 50% 50%/cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,7,9,0) 66%,#060709 100%)}
+.hero div{position:absolute;z-index:2;left:7vw;top:50%;transform:translateY(-50%)}
+.t{color:#f5f6f4!important;font-size:clamp(68px,10.5vw,176px)!important;line-height:1!important;letter-spacing:-.06em;margin:0 0 .22em -.04em!important}
+.hero .s{font-family:"PS",serif;font-weight:500;font-size:clamp(18px,1.7vw,26px);line-height:1.7;color:#d5d7d5;margin:0}
+.w{max-width:1120px;margin:0 auto;padding:0 28px}
+section{margin:0 0 clamp(120px,13vw,200px)}section.w,section.ch{margin:0 auto clamp(120px,13vw,200px)}section.hero{margin:0}
+.film{padding-top:70px}.film video{display:block;width:100%;background:#000}
+.ch{max-width:37em;margin:0 auto;padding:0 28px}
+.ch p{font-family:"PS","Noto Serif KR",serif;font-weight:500;color:#c9cbca;font-size:19px;line-height:2;margin:0 0 1.25em;word-break:keep-all;text-wrap:pretty}
+.ch strong{color:#f5f6f4;font-weight:500;border-bottom:1px solid #d9822b}
+.full{margin:0 0 clamp(54px,6vw,88px)}main .full img{width:100%;height:auto;border:0;border-radius:0;display:block}
+main figcaption{color:#8b9092;font-size:14px;line-height:1.7;margin:12px 0 0;text-align:left}.full figcaption{max-width:1120px;margin:12px auto 0;padding:0 28px}
+.say{text-align:center;color:#f5f6f4!important;font-size:clamp(25px,3vw,44px)!important;line-height:1.5!important;letter-spacing:-.035em;margin:clamp(70px,8vw,120px) auto!important;padding:0 24px;word-break:keep-all}
+.say.big{font-size:clamp(28px,4.3vw,66px)!important;line-height:1.42!important}
+.doc{position:relative;max-width:690px;margin:0 auto clamp(54px,6vw,84px);padding:44px 52px 46px;background:linear-gradient(168deg,#cdcabd,#bcb8a9 55%,#b0ab9b);color:#1a1a19;font-family:"PM","Noto Sans Mono",monospace;font-size:16px;line-height:1.8;transform:rotate(-.6deg);box-shadow:0 30px 80px rgba(0,0,0,.7)}
+.ch+.doc{margin-top:clamp(34px,4vw,56px)}.doc+.law,.full+.doc{margin-top:40px}.doc.slim{max-width:560px;transform:rotate(.7deg)}
+main .doc p.dh{font-size:21px;letter-spacing:.34em;margin:0 0 22px;padding:0 0 14px;border-bottom:2px solid #1a1a19;color:#1a1a19}
+.doc ol{list-style:none;margin:0;padding:0}.doc li{display:grid;grid-template-columns:4.6em 1fr;margin:0 0 .7em;color:#1a1a19;word-break:keep-all}.doc b{font-weight:400;color:#55524a}
+.doc dl{display:grid;grid-template-columns:7em 1fr;gap:.5em 1em;margin:0}.doc dt{color:#55524a;margin:0;font-weight:400}.doc dd{margin:0;color:#1a1a19;word-break:keep-all}.doc em{font-style:normal;background:#1a1a19;color:#cdcabd;padding:.1em .5em}
+.doc .st{position:absolute;right:34px;top:26px;transform:rotate(7deg);border:3px solid #9c2318;color:#9c2318;padding:2px 14px;font-size:21px;letter-spacing:.12em;opacity:.86}
+.mn p{display:grid;grid-template-columns:11.5em 1fr;margin:0 0 .55em;color:#1a1a19;font-size:16px;line-height:1.75;word-break:keep-all}
+.tb{max-width:1240px;margin:0 auto clamp(120px,13vw,200px);padding:0 28px}.tb h2{margin-bottom:.5em}.tb .in{font-family:"PS",serif;font-weight:500;font-size:19px;color:#a9adad;margin:0 0 44px}
+.law{list-style:none;margin:0;padding:0}.law li{display:grid;grid-template-columns:9em 16em 1fr;gap:0 22px;align-items:baseline;margin:0;padding:15px 0;border-top:1px solid #212528}.law li:last-child{border-bottom:1px solid #212528}
+.law i{font-style:normal;color:#d9822b;font-size:14px;font-variant-numeric:tabular-nums}.law b{color:#f2f3f1;font-weight:600;font-size:17px}.law q{quotes:none;font-family:"PS",serif;font-weight:500;font-size:18px;color:#d5d7d5;word-break:keep-all}.law span{color:#9aa0a2;font-size:16px;line-height:1.65;word-break:keep-all}
+.law .h{border:0;padding-bottom:10px}.law .h b,.law .h q,.law .h span{font-family:inherit;color:#7d8386;font-size:14px;font-weight:400}
+.law u{display:block;height:1.15em;width:88%;background:#c9cbca;text-decoration:none}
+.one{max-width:1120px;margin:clamp(70px,8vw,120px) auto 0;padding:0 28px}.lx{display:grid;grid-template-columns:auto 1fr;gap:0 clamp(18px,3vw,44px);align-items:baseline;padding:34px 0;border-top:1px solid #d9822b;border-bottom:1px solid #d9822b}.lx i{font-size:18px}.lx b{font-size:clamp(18px,1.8vw,25px)}.lx q{font-size:clamp(22px,2.7vw,40px);color:#f5f6f4;line-height:1.4}
+.duel{max-width:860px;margin:clamp(50px,6vw,80px) auto 0;padding:0 28px}.duel div{display:grid;grid-template-columns:4em 1fr;gap:0 18px;align-items:baseline;margin:0 0 20px}.duel .b{margin-left:clamp(0px,12vw,170px)}.duel .a{margin-right:clamp(0px,12vw,170px)}
+.duel span{font-size:14.5px;color:#7d8386}.duel .b span{color:#d9822b}.duel p{font-family:"PS",serif;font-weight:500;font-size:clamp(18px,1.55vw,22px);line-height:1.8;margin:0;color:#dcdedb;word-break:keep-all;text-wrap:pretty}
+.ends{display:grid;grid-template-columns:1fr 1fr;gap:44px 72px}section.ends{margin-bottom:clamp(70px,8vw,120px)}.ends h3{font-size:clamp(26px,2.6vw,38px);letter-spacing:-.03em;color:#f2f3f1;margin:0 0 .7em;border:0;padding:24px 0 0;border-top:3px solid #5b6164}.ends div+div h3{border-color:#d9822b}.ends p{font-family:"PS",serif;font-weight:500;font-size:18px;line-height:1.95;color:#c9cbca;margin:0 0 1.1em;word-break:keep-all;text-wrap:pretty}
+.last .full{margin-bottom:0}
+.team{border-top:1px solid #212528;padding-top:clamp(70px,8vw,110px)!important}.team h2{font-size:clamp(23px,2.2vw,31px);margin-bottom:.8em}.team p{font-size:16.5px;line-height:1.9;color:#a9adad;max-width:44em;word-break:keep-all}
+.team p+h2{margin-top:2.6em}.owe{list-style:none;margin:30px 0 84px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 56px}.owe li{padding:18px 0 20px;border-top:1px solid #212528;margin:0;color:#9aa0a2;font-size:15.5px;line-height:1.75;word-break:keep-all}.owe b{display:block;color:#f2f3f1;font-weight:600;font-size:17px;margin:0 0 4px}
+main a{color:#e39a4c}
+@media(max-width:1000px){.law li{grid-template-columns:1fr;gap:2px}.law .h{display:none}.law u{width:70%;height:1em;margin:.3em 0}}
+@media(max-width:820px){.hero{background-position:58% 50%}.hero div{left:24px;top:auto;bottom:9vh;transform:none}.hero:after{background:linear-gradient(180deg,rgba(6,7,9,0) 40%,rgba(6,7,9,.82) 74%,#060709 100%)}main .full img{height:60vw;min-height:250px;object-fit:cover}.ends,.owe{grid-template-columns:1fr}.ch p{font-size:18px}.doc{margin-left:16px;margin-right:16px;padding:32px 24px 34px;font-size:15px}.doc .st{top:18px;right:16px;font-size:16px}.mn p{grid-template-columns:1fr;font-size:15px}.duel .a,.duel .b{margin-left:0;margin-right:0}.duel div{grid-template-columns:3em 1fr;gap:0 10px}.lx{grid-template-columns:1fr;gap:8px}}
+@media(max-width:560px){.say.big{font-size:27px!important}.doc dl{grid-template-columns:5.6em 1fr}}
+.hero{background-position:62% 60%!important}.hero div{top:34%!important}.hero .s{color:#f1ece4!important;text-shadow:0 1px 14px #000}
+.cw{width:min(1000px,calc(100% - 40px));margin:30px auto}.ng{width:100%;height:auto;display:block}.ng .v{font:400 25px "PK",sans-serif;fill:#fff}.ng .k2{font:400 17px "PS",serif;fill:#d5d2cc}
+.see{list-style:none;margin:36px 0 0;padding:0}.see li{display:grid;grid-template-columns:1fr 1fr;gap:12px 56px;padding:26px 0;border-top:1px solid #2b2d31;margin:0}.see p{margin:0;word-break:keep-all;text-wrap:pretty}.see p:first-child{font:400 21px/1.55 "PK",sans-serif;color:#f2f3f1;letter-spacing:-.02em}.see p:last-child{font:500 18px/1.8 "PS",serif;color:#dd9a63}
+.pick,.ask{margin:0;padding:0;list-style:none}.pick li,.ask li{padding:18px 0;border-top:1px solid #2b2d31;margin:0;font:500 18.5px/1.8 "PS",serif;color:#d5d7d5;word-break:keep-all}.ask b{display:block;font:400 21px/1.5 "PK",sans-serif;color:#fff}.ask span{color:#a9adad;font-size:17px}.ask li:first-child{border-top:3px solid #d9822b}.nt{margin-top:2.4em;font-size:16px!important;color:#a9adad!important}
+@media(max-width:860px){.hero{background-position:90% 60%!important}.hero div{top:auto!important}.see li{grid-template-columns:1fr}.see p:first-child{font-size:19px}.see p:last-child{font-size:17px}.ng .v{font-size:36px}.ng .k2{font-size:30px}}
+</style></head>
+<body>
+<link rel="preload" href="fonts/story-black.woff" as="font" type="font/woff" crossorigin>
+
+<section class="hero"><div><p class="t">Paradigmata</p><p class="s">이곳 사람들은 여기가 지구인 줄 안다.</p></div></section>
+
+<section class="ch">
+<h2>달</h2>
+<p>이곳의 달은 이지러지지 않는다. 뜨지도 지지도 않고 늘 같은 자리에 걸려 있다. 뱃사람은 달을 보고 길을 잡고, 늙은이들은 조상이 거기서 왔다고 말한다.</p>
+<p>늙은이들의 말이 맞다. 그것은 이들을 싣고 온 배의 돛이다.</p>
+</section>
+
+<figure class="full"><img src="img/hb-land.jpg" alt="붉은 땅과 검은 바다가 있는 행성 곁에 군데군데 찢어진 둥근 돛이 떠 있다" width="1840" height="836" loading="lazy"><figcaption>이곳. 오른쪽에 펼쳐진 것이 배의 돛이다.</figcaption></figure>
+
+<section class="ch">
+<h2>끊어진 사람들</h2>
+<p>오래전 지구는 바깥 우주로 배를 띄웠다. 한두 척이 아니었다. 배마다 다른 별로 향했고, 닿은 곳을 사람이 살 땅으로 일구어 인류의 문명을 이어 갈 사람들을 실었다.</p>
+<p>배는 도착했다. 공기가 생기고 바다가 찼다. 그런데 문명을 이어야 할 사람들의 맥이 끊겼다.</p>
+<p>남은 이들은 돌을 쪼개 불을 피우는 데서 다시 시작했다. 무엇부터 배워야 하는지 알려 줄 사람이 없었다. 배에서 주운 조각 몇 개를 붙들고 그것만 끝없이 키웠다.</p>
+</section>
+
+<section class="tb seew">
+<h2>조각 하나로 세운 나라</h2>
+<p class="in">조각을 주운 무리마다 그것이 세상의 전부인 줄 알았다. 흰 글씨가 주운 것이고, 주황 글씨가 그것으로 세운 나라다.</p>
+<ul class="see"><li><p>별자리를 새긴 원반</p><p>베네치아. 별이 뜨는 시각은 초까지 맞히면서, 역병이 물로 번지는 줄은 모른다.</p></li><li><p>기관실의 보일러</p><p>맨체스터. 산만 한 기계를 밤낮으로 돌리면서, 그것이 무엇을 만드는지는 잊었다.</p></li><li><p>씨앗 창고의 장부</p><p>브르노. 완두와 사람을 한 장부에 적고, 누가 누구와 아이를 낳을지 정해 준다.</p></li><li><p>금이 간 시계 하나</p><p>베른. 온 도시의 종이 한꺼번에 울린다. 늦은 사람은 없는 사람으로 친다.</p></li></ul>
+</section>
+
+<section>
+<figure class="full"><img src="img/link-fall.jpg" alt="어두운 방 안에 둥근 쇠고리와 두 개의 렌즈가 달린 접속 장치가 있다" width="1600" height="900" loading="lazy"><figcaption>지금 게임의 접속 장치.</figcaption></figure>
+<div class="ch">
+<h2>장치</h2>
+<p>차폐실의 장치도 배에서 나온 것이다. 누가 만들었는지, 어떻게 움직이는지 아무도 모른다. 눌러야 할 단추 몇 개만 대대로 외운다.</p>
+<p>주인공은 장치에 앉아 낯선 도시에서 눈을 뜬다. 그곳도 제가 사는 세상의 한 귀퉁이인 줄 안다. 그래서 망설이지 않고 싸우고, 그 도시가 믿던 것을 뒤집고, 돌아온다.</p>
+</div>
+<p class="say">그곳은 주인공이 사는 세상이 아니다.</p>
+</section>
+
+<section>
+<figure class="full"><img src="img/hb-rank.jpg" alt="어둠 속에 늘어선 검투사와 보일러공, 망나니와 의사" width="1840" height="836" loading="lazy"><figcaption>길에서 만나는 이들. 지금 게임의 몹 모델을 한자리에 세워 그렸다.</figcaption></figure>
+<div class="ch">
+<h2>너무 튼튼한 사람들</h2>
+<p>이곳 사람들은 뼈가 부러져도 사흘이면 걷는다. 이틀 밤을 자지 않고 성벽을 지키고, 서리 내린 강을 맨몸으로 건넌다. 이름난 장수는 쇠문을 어깨로 밀어 연다. 다들 사람이란 본래 그런 줄 안다.</p>
+<p>차폐실에 낡은 의학서가 한 권 있다. 부러진 뼈가 붙는 데 여섯 주가 걸린다고 적혀 있다. 읽은 사람마다 책이 틀렸다고 한다.</p>
+<p>책은 맞다. 지구 사람의 몸을 적은 책이다.</p>
+<p>지구는 먼 땅에서 버티라고 이 몸을 만들었다. 인류를 이으라고 보낸 몸이다. 지금 지구는 그 몸을 보고 사람이 아니라고 한다.</p>
+</div>
+</section>
+
+<section class="tb seew">
+<h2>처음부터 보였다</h2>
+<p class="in">플레이어는 게임이니까 그러려니 하고 넘긴다. 흰 글씨가 화면에 나오는 것이고, 주황 글씨가 까닭이다.</p>
+<ul class="see"><li><p>차폐실의 시계만 다른 시계와 맞지 않는다.</p><p>고장이 아니다. 그 시계만 지구의 시각을 가리킨다.</p></li><li><p>일식이 해마다 같은 날 같은 시각에 온다.</p><p>달이 하늘의 한자리에 묶여 있어서다.</p></li><li><p>제 몸만 한 쇳덩이 무기를 휘두른다.</p><p>그만큼 세게 만들어진 몸이다.</p></li><li><p>열두 살 병사가 창을 들고, 마흔 살 노인이 늙어 죽는다.</p><p>이곳의 한 해는 지구의 두 해에 가깝다. 병사는 스물둘, 노인은 일흔다섯이다.</p></li><li><p>땅을 한 길만 파면 어디서나 붉은 흙이 나온다.</p><p>검은 흙은 배가 나중에 덮은 것이다.</p></li><li><p>아무리 파도 오래된 뼈가 나오지 않는다.</p><p>배가 오기 전에는 아무것도 살지 않았다.</p></li><li><p>옛 지도가 땅과 하나도 맞지 않는다.</p><p>지구의 지도다.</p></li><li><p>무전기를 켜면 달 쪽에서 이름을 부르는 소리가 난다.</p><p>배가 아직 승객 명단을 부르고 있다.</p></li></ul>
+</section>
+
+<section>
+<figure class="full"><img src="img/hb-ice.jpg" alt="거대한 얼음벽 아래에 등불을 든 세 사람이 서 있다" width="1840" height="920" loading="lazy"><figcaption>그린란드.</figcaption></figure>
+<div class="ch">
+<h2>처음으로 보스가 옳았다</h2>
+<p>그린란드의 보스는 땅이 움직이지 않는다고 한다. 주인공은 늘 하던 대로 반례를 찾으러 간다. 스무 나라에서 그렇게 이겨 왔다.</p>
+<p>얼음에 말뚝을 박고 잰다. 움직이지 않는다. 다시 잰다. 움직이지 않는다. 해안을 바꾸어 또 잰다. 땅은 손톱만큼도 움직이지 않는다.</p>
+<p>보스가 옳았다.</p>
+</div>
+<p class="say">지구의 땅은 움직인다.</p>
+<div class="ch"><p>화면 앞에 앉은 사람은 그것을 학교에서 배웠다. 주인공보다 먼저 안다.</p></div>
+</section>
+
+<section class="ch now">
+<h2>지금까지 고른 것</h2>
+<ul class="pick">
+<li>지구는 외우주 곳곳으로 배를 보냈다. 이곳은 그 배가 닿아 일군 행성이고, 사는 사람들은 그것을 모른다.</li>
+<li>땅은 일구었지만 문명의 맥이 끊겼다. 잃어버린 기술의 일부만 키워 기형적인 사회가 되었다.</li>
+<li>사람들은 우주에서 살도록 개량된 인간이다. 그래서 초인처럼 싸우고, 지구는 이들을 사람으로 보지 않는다.</li>
+<li>접속 장치도 잃어버린 기술이다. 주인공은 건너간 곳이 제가 사는 세상인 줄 알고 패러다임을 뒤집고 돌아온다.</li>
+<li>나라 하나가 생각 하나에서 나왔다. 그럴듯해질 때까지 사이를 메운다.</li>
+<li>주인공이 반박한 것이 그 뒤의 게임을 바꾼다.</li>
+<li>사람이 자원으로 쓰이는, 박살 난 세상이다.</li>
+<li>따로 붙이는 제목은 없다. 겉모습은 다크판타지다.</li>
+</ul>
+</section>
+
+<section class="ch">
+<h2>하나씩 정할 것</h2>
+<ol class="ask"><li><b>장치로 건너간 그곳은 어디인가</b><span>다른 배가 닿은 다른 행성인지, 같은 행성의 먼 나라인지, 배에 남은 지구의 기록인지.</span></li><li><b>문명의 맥은 왜 끊겼나</b><span>사고였는지, 사람들끼리의 일이었는지, 누가 일부러 끊었는지.</span></li><li><b>주인공은 왜 그 장치에 앉았나</b><span>스스로 앉았는지, 앉혀졌는지. 무엇을 바라고 건너가는지.</span></li><li><b>지구는 어떻게 이들을 다시 만나나</b><span>지구가 찾아오는지, 이곳의 신호가 지구에 닿는지.</span></li><li><b>언제 밝히나</b><span>끝에서 터뜨릴지, 가운데서 터뜨리고 나머지를 그다음 이야기로 쓸지.</span></li><li><b>마지막에 무엇을 고르나</b><span>모두 정해진 다음에 정한다.</span></li></ol>
+<p class="nt">달이 돛이라는 것, 나라마다 주운 조각, 단서와 의학서, 그린란드 장면은 Claude가 낸 안입니다. 스물두 필드에 나누어 심을 단서와 근거는 <a href="story-notes.html">단서표</a>에 있습니다.</p>
+</section>
+
+</body>
+</html>
